@@ -13,8 +13,10 @@ Everything works for 14 days for free. After that you buy Panels once, with all 
 ## Install
 
 1. Open `Panels.zip` and move **Panels** to your Applications folder.
-2. Open Panels. macOS says that it can't check the app, because Panels isn't notarized by Apple. Click **Done**.
+2. Open Panels from there. macOS says that it can't check the app, because Panels isn't notarized by Apple. Click **Done**, not **Move to Trash**.
 3. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to Panels.
+
+If macOS says that Panels can't be opened, that copy is in the Trash or was moved. Open the one in your Applications folder, and then click **Open Anyway** again.
 
 You do this once. Later versions install by themselves.
 
