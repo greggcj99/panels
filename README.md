@@ -6,7 +6,7 @@ A lightweight web browser for the Mac that stays out of the way.
 
 Tabs stand below each other beside the page, one field takes you anywhere, and the controls float on Liquid Glass. Panels uses the web engine built into macOS, so the app itself is tiny.
 
-**The first version is coming soon**, for Macs with Apple silicon (M1 or later) and macOS 12 or later. The glass look needs macOS 26 or later.
+**[Download Panels](https://github.com/greggcj99/panels/releases/latest/download/Panels.zip)** for Macs with Apple silicon (M1 or later) and macOS 12 or later. The glass look needs macOS 26 or later.
 
 Everything works for 14 days for free. After that you buy Panels once, with all updates, and use it on up to 3 Macs: choose **Panels > License**.
 
